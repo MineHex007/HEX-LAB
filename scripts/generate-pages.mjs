@@ -49,7 +49,7 @@ for (const [key,label] of pages) {
 <body data-page="${key}"><a class="skip" href="#main">跳至主要内容</a><canvas id="particles" aria-hidden="true"></canvas>
 <header class="header"><div class="nav-inner"><a class="brand" href="${href('home')}" aria-label="HEX LAB 首页"><span class="brand-mark">H<span>·</span></span><span>HEX LAB<small>个人数字实验室</small></span></a><button class="menu-button" type="button" aria-expanded="false" aria-controls="navigation" aria-label="展开导航">☰</button><nav id="navigation" aria-label="主导航">${nav}</nav></div></header>
 <main id="main">${key==='home'?'':'<section class="sub-hero" aria-label="页面顶部装饰横幅"></section>'}${bodies[key]}</main>
-<footer class="footer"><div class="wrap footer-inner"><div><h2>保持好奇，继续动手。</h2><p>探索硬件、网络与那些有趣的小东西。</p><p class="footer-note">© HEX LAB · 个人数字实验室</p></div><a class="footer-button" href="${href(key==='about'?'home':'about')}">${key==='about'?'返回首页':'关于实验室'}</a></div></footer><button id="back-top" type="button" aria-label="返回顶部" hidden>↑</button>
+<footer class="footer"><div class="wrap footer-inner"><div><h2>保持好奇，继续动手。</h2><p>探索硬件、网络与那些有趣的小东西。</p><p class="footer-note">© HEX LAB · 个人数字实验室 · GPL-3.0</p></div><a class="footer-button" href="${href(key==='about'?'home':'about')}">${key==='about'?'返回首页':'关于实验室'}</a></div></footer><button id="back-top" type="button" aria-label="返回顶部" hidden>↑</button>
 <dialog id="details" aria-labelledby="dialog-title"><button class="dialog-close" type="button" aria-label="关闭详情">×</button><div id="dialog-content"></div></dialog></body></html>
 `;
   const directory = key === 'home' ? root : resolve(root,key);
