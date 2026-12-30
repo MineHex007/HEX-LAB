@@ -44,7 +44,7 @@ npm run build
 - [优化] 粒子效果与 flippercn.com 1:1 对齐（canvas-nest v1.0.1 算法，color 0,205,205 / opacity 0.7 / count 99）：固定 99 个粒子与每帧 ±1px 位移，连线半径 ≈77.5px、鼠标感应半径 ≈141.4px，悬停在 100–141px 环形区域的粒子被缓慢牵引向鼠标，线宽与透明度随距离衰减，粒子点改为与对照站一致的 1px 深色点。
 - 完成 GitHub Pages 部署配置（Settings → Pages 的 Source 设为 GitHub Actions）。
 - 启用 GitHub Actions 作为 Pages 发布来源。
-- 完成网站构建及线上部署验证：重跑失败的部署工作流（第 2 次运行）build 与 deploy 均成功，线上地址 https://minecraft86837.github.io/HEX-LAB/ 可访问，六个页面与 CSS/JS/SVG/模板资源均返回 200。
+- 完成网站构建及线上部署验证：重跑失败的部署工作流（第 2 次运行）build 与 deploy 均成功，线上地址 https://minhex007.github.io/HEX-LAB/ 可访问，六个页面与 CSS/JS/SVG/模板资源均返回 200。
 - 完成 HEX LAB 独立 GitHub 仓库初始化。
 - 完成项目源目录身份核验。
 - 完成项目文件安全检查。
@@ -58,7 +58,7 @@ npm run build
 
 ## 开源许可证
 
-本项目采用 [GNU General Public License v3.0（GPL-3.0）](./LICENSE) 开源，Copyright (C) 2026 Minecraft86837
+本项目采用 [GNU General Public License v3.0（GPL-3.0）](./LICENSE) 开源，Copyright (C) 2026 MineHex007
 
 你可以在遵守 GPL-3.0 条款的前提下使用、复制、修改和分发本软件：分发本软件或基于它的修改版时，必须同样以 GPL-3.0 许可证开源，并保留版权声明与许可声明。本软件按「现状」提供，不附带任何明示或暗示的担保。完整条款见 [LICENSE](./LICENSE)。
 
